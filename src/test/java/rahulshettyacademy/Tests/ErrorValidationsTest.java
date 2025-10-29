@@ -20,7 +20,7 @@ public class ErrorValidationsTest extends BaseTest{
 	 public void LoginErrorValidation() throws IOException{
 		String name = "ZARA COAT 3";
 		String countryName="India";
-		ProductCatalogue productcatalogue = landingpage.LoginInfo("narendaruppala002@gmail.com","Rahulshettyacademy@25");
+		ProductCatalogue productcatalogue = landingpage.LoginInfo("narendaruppala002@gmail.com","Rahulshettyacademy@25");  //changes user name 
 		Assert.assertEquals("Incorrect email or password.",landingpage.errorMessage());
 		//AssertJUnit.assertEquals("Incorrect email or password.",landingpage.errorMessage());
 		System.out.println("got error message when tried to login because credintials was wrong");
